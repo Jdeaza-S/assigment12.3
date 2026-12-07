@@ -5,8 +5,8 @@
    Tutorial 10
    Tutorial Case
 
-   Author: 
-   Date:  
+   Author: Juan DeazA
+   Date:  12/7/2026
 
    Filename:   lht_calendar.js  
 
