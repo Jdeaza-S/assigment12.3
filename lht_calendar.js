@@ -6,7 +6,7 @@
    Tutorial Case
 
    Author: Juan Deaza Santana
-   Date:   2026-12-07
+   Date:   12/4/2026
 
    Filename:   lht_calendar.js  
 
